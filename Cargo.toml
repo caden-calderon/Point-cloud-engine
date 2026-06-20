@@ -1,0 +1,22 @@
+[workspace]
+members = [
+    "crates/point-app",
+    "crates/point-core",
+    "crates/point-gpu",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1"
+bytemuck = { version = "1", features = ["derive"] }
+glam = "0.30"
+image = { version = "0.25", default-features = false, features = ["png"] }
+pollster = "0.4"
+thiserror = "2"
+wgpu = "26"
+winit = "0.30"
